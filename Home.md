@@ -22,4 +22,4 @@ In case you are on a small budget, obtain a thing with a dual core processor, 4G
 
 If the finances are flexible, then you definitely may want to appear for devices with quad core processors, 8 16 GB of system memory and also a more recent graphics card model.
 
-Find More Information: 
+Find More Information: https://havethisbeast.com/best-gaming-laptop-2017/
